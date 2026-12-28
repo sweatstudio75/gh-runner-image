@@ -1,6 +1,10 @@
 # syntax=docker/dockerfile:1.7
 
-FROM myoung34/github-runner:latest
+# Pinned to an Ubuntu release, not `:latest`: upstream moved `latest` from 20.04
+# to 26.04, which broke Dockerfile.chrome (Playwright 1.60 does not support
+# 26.04). This tag still rolls with new runner versions. Upstream stops
+# refreshing a release at some point (focal: 2026-11-02): move on before that.
+FROM myoung34/github-runner:ubuntu-noble
 
 # Purge legacy Node from the Ubuntu base. Ubuntu 20.04 ships nodejs 10 without
 # npm; this combo shadows actions/setup-node@v4 and leaves jobs with
