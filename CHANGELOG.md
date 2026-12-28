@@ -1,3 +1,9 @@
+## [2.1.2](https://github.com/sweatstudio75/gh-runner-image/compare/v2.1.1...v2.1.2) (2026-12-28)
+
+### Bug Fixes
+
+* **ci:** pin the Ubuntu release and let the weekly build reach the runners ([7e079d5](https://github.com/sweatstudio75/gh-runner-image/commit/7e079d5add247c931d4f7fbbbfefa1f98b7ac492))
+
 ## [2.1.1](https://github.com/sweatstudio75/gh-runner-image/compare/v2.1.0...v2.1.1) (2026-09-28)
 
 ### Bug Fixes
